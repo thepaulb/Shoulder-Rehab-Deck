@@ -1,0 +1,3206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fix the Cascade — Shoulder & Elbow Rehab Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css"
+    />
+
+    <style>
+      :root {
+        --navy: #0d1117;
+        --navy2: #161b24;
+        --navy3: #1e2636;
+        --amber: #f0a500;
+        --amber2: #ffc84a;
+        --teal: #2dd4bf;
+        --teal2: #99f6e4;
+        --rose: #fb7185;
+        --rose2: #fda4af;
+        --sage: #86efac;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: rgba(255, 255, 255, 0.08);
+      }
+
+      .reveal-viewport {
+        background: var(--navy);
+      }
+      .reveal {
+        font-family: "Open Sans", sans-serif;
+        color: var(--text);
+      }
+      .reveal .slides {
+        text-align: left;
+      }
+      .reveal .slides section {
+        padding: 0;
+      }
+      .reveal h1,
+      .reveal h2,
+      .reveal h3 {
+        font-family: "Open Sans", sans-serif;
+        text-transform: none;
+        letter-spacing: -0.02em;
+      }
+      .reveal h1 {
+        font-size: 4rem;
+        font-weight: 500;
+      }
+      .reveal h2 {
+        font-size: 1.75rem;
+        font-weight: 500;
+      }
+      .reveal h3 {
+        font-size: 1.25rem;
+        font-weight: 400;
+        font-style: italic;
+      }
+      .reveal p,
+      .reveal li {
+        font-size: 1rem;
+        line-height: 1.7;
+        font-weight: 300;
+      }
+      .reveal .progress {
+        color: var(--amber);
+      }
+      .reveal .controls {
+        color: var(--amber);
+      }
+
+      /* ===== SLIDE WRAPPER ===== */
+      .slide-inner {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 5vh 8vw;
+        box-sizing: border-box;
+        position: relative;
+        overflow: hidden;
+      }
+      .slide-inner.center {
+        align-items: center;
+        text-align: center;
+      }
+
+      /* ===== GRAIN OVERLAY ===== */
+      .slide-inner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.5;
+      }
+      .slide-inner > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* ===== ACCENT LINE ===== */
+      .accent-line {
+        width: 60px;
+        height: 3px;
+        background: var(--amber);
+        margin-bottom: 1.5rem;
+        border-radius: 2px;
+      }
+      .accent-line.teal {
+        background: var(--teal);
+      }
+      .accent-line.rose {
+        background: var(--rose);
+      }
+      .accent-line.sage {
+        background: var(--sage);
+      }
+
+      /* ===== SECTION TAG ===== */
+      .section-tag {
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.8rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--amber);
+        margin-bottom: 0.75rem;
+        opacity: 0.8;
+      }
+      .section-tag.teal {
+        color: var(--teal);
+      }
+      .section-tag.rose {
+        color: var(--rose);
+      }
+      .section-tag.sage {
+        color: var(--sage);
+      }
+
+      /* ===== TITLE SLIDE ===== */
+      .title-bg {
+        background:
+          radial-gradient(
+            ellipse at 30% 50%,
+            rgba(240, 165, 0, 0.12) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse at 80% 20%,
+            rgba(45, 212, 191, 0.08) 0%,
+            transparent 50%
+          ),
+          var(--navy);
+      }
+      .big-number {
+        font-family: "Open Sans", serif;
+        font-size: 18rem;
+        font-weight: 900;
+        color: rgba(255, 255, 255, 0.03);
+        position: absolute;
+        right: -2rem;
+        bottom: -4rem;
+        line-height: 1;
+        pointer-events: none;
+        user-select: none;
+      }
+      .nav-hint {
+        position: absolute;
+        bottom: 2rem;
+        right: 2rem;
+        font-family: "Open Sans", serif;
+        font-size: 0.8rem;
+
+        color: var(--muted);
+        letter-spacing: 0.1em;
+        text-align: right;
+        line-height: 1.8;
+      }
+      .nav-key {
+        display: inline-block;
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        padding: 1px 5px;
+        background: rgba(255, 255, 255, 0.04);
+      }
+
+      /* ===== PAIN MAP SLIDE ===== */
+      .pain-map-container {
+        display: flex;
+        gap: 4vw;
+        align-items: center;
+        width: 100%;
+      }
+      .body-diagram {
+        flex: 0 0 200px;
+      }
+      .body-svg {
+        width: 100%;
+        filter: drop-shadow(0 0 20px rgba(240, 165, 0, 0.2));
+      }
+      .pain-points-list {
+        flex: 1;
+      }
+      .pain-point {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        margin-bottom: 0.9rem;
+        padding: 0.6rem 0.9rem;
+        border-radius: 8px;
+        border-left: 3px solid transparent;
+        background: rgba(255, 255, 255, 0.03);
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .pain-point:hover {
+        background: rgba(255, 255, 255, 0.07);
+        transform: translateX(4px);
+      }
+      .pain-point.amber {
+        border-color: var(--amber);
+      }
+      .pain-point.teal {
+        border-color: var(--teal);
+      }
+      .pain-point.rose {
+        border-color: var(--rose);
+      }
+      .pain-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        flex-shrink: 0;
+        margin-top: 4px;
+      }
+      .pain-dot.amber {
+        background: var(--amber);
+        box-shadow: 0 0 8px var(--amber);
+      }
+      .pain-dot.teal {
+        background: var(--teal);
+        box-shadow: 0 0 8px var(--teal);
+      }
+      .pain-dot.rose {
+        background: var(--rose);
+        box-shadow: 0 0 8px var(--rose);
+      }
+      .pain-point-text strong {
+        font-size: 1rem;
+
+        font-weight: 500;
+      }
+      .pain-point-text span {
+        display: block;
+        font-size: 1rem;
+
+        color: var(--muted);
+        margin-top: 2px;
+      }
+
+      /* ===== CASCADE DIAGRAM ===== */
+      .cascade-flow {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        max-width: 640px;
+      }
+      .cascade-node {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.7rem 1rem;
+        border-radius: 8px;
+        background: var(--navy2);
+        border: 1px solid var(--border);
+        position: relative;
+      }
+      .cascade-node.highlight {
+        background: rgba(240, 165, 0, 0.08);
+        border-color: rgba(240, 165, 0, 0.3);
+      }
+      .cascade-icon {
+        font-size: 1.2rem;
+        width: 2rem;
+        text-align: center;
+      }
+      .cascade-text strong {
+        font-size: 1rem;
+        font-weight: 500;
+      }
+      .cascade-text span {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      .cascade-arrow {
+        text-align: center;
+        color: var(--amber);
+        font-size: 1.2rem;
+        padding: 0.1rem 0;
+        opacity: 0.7;
+        margin-left: 1.5rem;
+      }
+
+      /* ===== ACCORDION ===== */
+      .accordion {
+        width: 100%;
+      }
+      .acc-item {
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 0;
+      }
+      .acc-trigger {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem 0;
+        cursor: pointer;
+        width: 100%;
+        background: none;
+        border: none;
+        color: var(--text);
+        text-align: left;
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.82rem;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .acc-trigger:hover {
+        color: var(--amber2);
+      }
+      .acc-trigger .acc-arrow {
+        font-size: 1rem;
+
+        transition: transform 0.3s;
+        color: var(--muted);
+      }
+      .acc-trigger.open .acc-arrow {
+        transform: rotate(180deg);
+        color: var(--amber);
+      }
+      .acc-body {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+      }
+      .acc-body.open {
+        max-height: 300px;
+      }
+      .acc-content {
+        padding: 0 0 0.75rem 1rem;
+        font-size: 1rem;
+
+        color: var(--muted);
+        line-height: 1.7;
+        border-left: 2px solid rgba(240, 165, 0, 0.3);
+      }
+
+      /* ===== PHASE CARDS ===== */
+      .phase-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        width: 100%;
+      }
+      .phase-card {
+        padding: 1.2rem;
+        border-radius: 10px;
+        background: var(--navy2);
+        border: 1px solid var(--border);
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+        cursor: pointer;
+      }
+      .phase-card:hover {
+        border-color: rgba(240, 165, 0, 0.3);
+        transform: translateY(-2px);
+      }
+      .phase-num {
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.8rem;
+        letter-spacing: 0.1em;
+        margin-bottom: 0.5rem;
+      }
+      .phase-card h4 {
+        font-family: "Open Sans", sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        margin: 0 0 0.4rem;
+      }
+      .phase-card p {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin: 0;
+        line-height: 1.5;
+      }
+      .phase-duration {
+        margin-top: 0.6rem;
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        color: var(--amber);
+        letter-spacing: 0.05em;
+      }
+
+      /* ===== EXERCISE TABLE ===== */
+      .ex-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .ex-table th {
+        font-family: "Open Sans", sans-serif;
+        font-size: 1rem;
+
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        padding: 0.5rem 0.7rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+      }
+      .ex-table td {
+        padding: 0.55rem 0.7rem;
+        font-size: 1rem;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        vertical-align: top;
+      }
+      .ex-table tr:hover td {
+        background: rgba(255, 255, 255, 0.02);
+      }
+      .badge {
+        display: inline-block;
+        padding: 2px 7px;
+        border-radius: 20px;
+        font-family: "Open Sans", sans-serif;
+        font-size: 1rem;
+
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+      .badge.amber {
+        background: rgba(240, 165, 0, 0.15);
+        color: var(--amber2);
+        border: 1px solid rgba(240, 165, 0, 0.2);
+      }
+      .badge.teal {
+        background: rgba(45, 212, 191, 0.12);
+        color: var(--teal2);
+        border: 1px solid rgba(45, 212, 191, 0.2);
+      }
+      .badge.rose {
+        background: rgba(251, 113, 133, 0.12);
+        color: var(--rose2);
+        border: 1px solid rgba(251, 113, 133, 0.2);
+      }
+      .badge.sage {
+        background: rgba(134, 239, 172, 0.12);
+        color: var(--sage);
+        border: 1px solid rgba(134, 239, 172, 0.2);
+      }
+
+      /* ===== TRAFFIC LIGHT / WARNING ===== */
+      .warning-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.8rem;
+        width: 100%;
+      }
+      .w-card {
+        padding: 1rem;
+        border-radius: 8px;
+        background: var(--navy2);
+        border: 1px solid var(--border);
+      }
+      .w-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        margin-bottom: 0.6rem;
+      }
+      .w-dot.green {
+        background: var(--sage);
+        box-shadow: 0 0 10px rgba(134, 239, 172, 0.4);
+      }
+      .w-dot.amber {
+        background: var(--amber);
+        box-shadow: 0 0 10px rgba(240, 165, 0, 0.4);
+      }
+      .w-dot.red {
+        background: var(--rose);
+        box-shadow: 0 0 10px rgba(251, 113, 133, 0.4);
+      }
+      .w-card h5 {
+        font-size: 1rem;
+
+        font-weight: 500;
+        margin: 0 0 0.4rem;
+      }
+      .w-card ul {
+        margin: 0;
+        padding-left: 1rem;
+      }
+      .w-card li {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-bottom: 0.2rem;
+        line-height: 1.5;
+      }
+
+      /* ===== TIMELINE ===== */
+      .timeline {
+        width: 100%;
+        position: relative;
+        padding-top: 2rem;
+      }
+      .timeline-track {
+        height: 3px;
+        background: var(--border);
+        border-radius: 2px;
+        position: relative;
+        margin-bottom: 2rem;
+      }
+      .timeline-fill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        background: linear-gradient(90deg, var(--amber), var(--teal));
+        border-radius: 2px;
+        width: 100%;
+      }
+      .timeline-nodes {
+        display: flex;
+        justify-content: space-between;
+        margin-top: -1.5rem;
+      }
+      .t-node {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        flex: 1;
+      }
+      .t-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        border: 2px solid var(--amber);
+        background: var(--navy);
+        flex-shrink: 0;
+      }
+      .t-dot.active {
+        background: var(--amber);
+        box-shadow: 0 0 10px var(--amber);
+      }
+      .t-label {
+        font-size: 0.8rem;
+        text-align: center;
+        color: var(--muted);
+        font-family: "Open Sans", sans-serif;
+      }
+      .t-sublabel {
+        font-size: 1rem;
+
+        text-align: center;
+        color: var(--text);
+        font-weight: 500;
+        margin-top: -0.2rem;
+      }
+
+      /* ===== TWO-COL ===== */
+      .two-col {
+        display: flex;
+        gap: 3vw;
+        align-items: flex-start;
+        width: 100%;
+      }
+      .col {
+        flex: 1;
+      }
+
+      /* ===== STAT CALLOUT ===== */
+      .stat-row {
+        display: flex;
+        gap: 1.5rem;
+        margin: 1.2rem 0;
+      }
+      .stat-box {
+        flex: 1;
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: var(--navy2);
+        text-align: center;
+      }
+      .stat-num {
+        font-family: "Open Sans", sans-serif;
+        font-size: 2rem;
+        font-weight: 500;
+        color: var(--amber);
+      }
+      .stat-label {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-top: 0.2rem;
+      }
+
+      /* ===== DAILY ROUTINE ===== */
+      .routine-steps {
+        width: 100%;
+      }
+      .r-step {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        padding: 0.65rem 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .r-num {
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.8rem;
+        color: var(--amber);
+        width: 1.5rem;
+        flex-shrink: 0;
+        padding-top: 0.1rem;
+      }
+      .r-text strong {
+        font-size: 1rem;
+        font-weight: 500;
+      }
+      .r-text span {
+        display: block;
+        font-size: 1rem;
+
+        color: var(--muted);
+      }
+
+      /* ===== MODIFICATION CARDS ===== */
+      .mod-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+        width: 100%;
+      }
+      .mod-card {
+        padding: 1rem 1.2rem;
+        border-radius: 8px;
+        background: var(--navy2);
+        border: 1px solid var(--border);
+      }
+      .mod-card .exercise-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+        font-weight: 700;
+      }
+      .mod-swap {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.3rem;
+        font-size: 1rem;
+      }
+      .mod-swap .from {
+        text-decoration: line-through;
+        color: var(--rose);
+      }
+      .mod-swap .arrow {
+        color: var(--muted);
+      }
+      .mod-swap .to {
+        color: var(--sage);
+      }
+      .mod-note {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      /* ===== ANATOMY CALLOUT BOX ===== */
+      .anatomy-box {
+        background: linear-gradient(
+          135deg,
+          rgba(240, 165, 0, 0.08),
+          rgba(45, 212, 191, 0.05)
+        );
+        border: 1px solid rgba(240, 165, 0, 0.2);
+        border-radius: 10px;
+        padding: 1.2rem 1.4rem;
+        max-width: 680px;
+      }
+      .anatomy-box p {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: var(--text);
+        margin: 0;
+      }
+
+      /* Navigation map */
+      .nav-map {
+        position: absolute;
+        bottom: 1.5rem;
+        left: 8vw;
+        display: flex;
+        gap: 0.4rem;
+        align-items: center;
+        font-family: "Open Sans", sans-serif;
+        font-size: 0.66rem;
+        color: var(--muted);
+        letter-spacing: 0.05em;
+      }
+      .nav-map span {
+        opacity: 0.5;
+      }
+      .nav-map .current {
+        color: var(--amber);
+        opacity: 1;
+        font-weight: 500;
+      }
+
+      /* Pulse animation for pain dot */
+      @keyframes pulse {
+        0%,
+        100% {
+          box-shadow: 0 0 6px var(--rose);
+          transform: scale(1);
+        }
+        50% {
+          box-shadow: 0 0 14px var(--rose);
+          transform: scale(1.3);
+        }
+      }
+      .pain-dot.pulse {
+        animation: pulse 2s infinite;
+      }
+
+      /* Fade in fragments */
+      .reveal .slides .fragment {
+        opacity: 0;
+        transition: opacity 0.5s;
+      }
+      .reveal .slides .fragment.visible {
+        opacity: 1;
+      }
+
+      /* Scrollable content */
+      .scrollable {
+        overflow-y: auto;
+        max-height: 62vh;
+        padding-right: 0.5rem;
+      }
+      .scrollable::-webkit-scrollbar {
+        width: 4px;
+      }
+      .scrollable::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .scrollable::-webkit-scrollbar-thumb {
+        background: var(--border);
+        border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <!-- ===================== SECTION 0: TITLE ===================== -->
+        <section>
+          <section>
+            <div class="slide-inner title-bg">
+              <div class="section-tag">Your Recovery Guide</div>
+              <div class="accent-line"></div>
+              <h1 style="max-width: 700px; line-height: 1.1">
+                Fix the<br /><em style="color: var(--amber)">Cascade</em>
+              </h1>
+              <p
+                style="
+                  max-width: 480px;
+                  margin-top: 1rem;
+                  font-size: 1rem;
+                  color: var(--muted);
+                "
+              >
+                A step-by-step guide to understanding and resolving your left
+                shoulder and elbow pain — starting with the real source: your
+                upper back.
+              </p>
+              <div class="big-number">↓→</div>
+              <div class="nav-hint">
+                Navigate <span class="nav-key">→</span> for main sections<br />
+                Navigate <span class="nav-key">↓</span> to go deeper in each
+                section<br />
+                <span style="opacity: 0.5"
+                  >Use arrow keys or click the controls</span
+                >
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag">Before You Begin</div>
+              <div class="accent-line" style="background: var(--rose)"></div>
+              <h2 style="color: var(--rose2)">⚠ Important Note</h2>
+              <p style="max-width: 560px; margin-top: 0.5rem">
+                This guide is an educational resource based on physiotherapy
+                principles. It is <strong>not</strong> a substitute for
+                professional medical advice.
+              </p>
+              <div
+                class="anatomy-box"
+                style="
+                  margin-top: 1.5rem;
+                  border-color: rgba(251, 113, 133, 0.3);
+                  background: rgba(251, 113, 133, 0.05);
+                "
+              >
+                <p>
+                  Because your symptoms include
+                  <strong>unilateral weakness</strong> (left side much weaker
+                  than right) across multiple joints, it is strongly recommended
+                  to have
+                  <strong
+                    >at least one assessment with a physiotherapist</strong
+                  >
+                  to rule out nerve involvement before beginning any exercise
+                  programme. This guide will give you the language and framework
+                  to have a productive conversation with them.
+                </p>
+              </div>
+              <div style="margin-top: 1.5rem">
+                <div class="w-card" style="max-width: 400px">
+                  <div class="w-dot red"></div>
+                  <h5>See a doctor urgently if you experience:</h5>
+                  <ul>
+                    <li>Numbness or tingling running into your hand</li>
+                    <li>Progressive muscle wasting or rapid weakness</li>
+                    <li>Symptoms on <em>both</em> sides simultaneously</li>
+                    <li>Loss of bowel or bladder control</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag">The Big Picture</div>
+              <div class="accent-line"></div>
+              <h2>Your road map</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  margin-bottom: 1.5rem;
+                  max-width: 500px;
+                "
+              >
+                Navigate right to move through the five sections. Each section
+                has deeper slides underneath (↓). Start here and follow the
+                cascade.
+              </p>
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 0.6rem;
+                  width: 100%;
+                  max-width: 600px;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 0.7rem 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <span style="font-size: 1.2rem">🔍</span>
+                  <div>
+                    <strong style="font-size: 1rem"
+                      >01 — What's Happening</strong
+                    ><span
+                      style="
+                        display: block;
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                      "
+                      >Understand your symptoms and the cascade</span
+                    >
+                  </div>
+                  <span
+                    style="
+                      margin-left: auto;
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                    "
+                    >→</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 0.7rem 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <span style="font-size: 1.2rem">🧬</span>
+                  <div>
+                    <strong style="font-size: 1rem">02 — Why It Hurts</strong
+                    ><span
+                      style="
+                        display: block;
+                        font-size: 1rem;
+
+                        color: var(--muted);
+                      "
+                      >The science behind trigger points and nerve pain</span
+                    >
+                  </div>
+                  <span
+                    style="
+                      margin-left: auto;
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                    "
+                    >→</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 0.7rem 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <span style="font-size: 1.2rem">🏥</span>
+                  <div>
+                    <strong style="font-size: 1rem"
+                      >03 — Your Recovery Plan</strong
+                    ><span
+                      style="
+                        display: block;
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                      "
+                      >Four phases, 8–12 weeks, step by step</span
+                    >
+                  </div>
+                  <span
+                    style="
+                      margin-left: auto;
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                    "
+                    >→</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 0.7rem 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <span style="font-size: 1.2rem">🏋️</span>
+                  <div>
+                    <strong style="font-size: 1rem"
+                      >04 — Training Smarter</strong
+                    ><span
+                      style="
+                        display: block;
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                      "
+                      >Gym modifications so you don't have to stop</span
+                    >
+                  </div>
+                  <span
+                    style="
+                      margin-left: auto;
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                    "
+                    >→</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 0.7rem 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <span style="font-size: 1.2rem">🚦</span>
+                  <div>
+                    <strong style="font-size: 1rem">05 — Warning Signs</strong
+                    ><span
+                      style="
+                        display: block;
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                      "
+                      >When to self-manage vs. seek help</span
+                    >
+                  </div>
+                  <span
+                    style="
+                      margin-left: auto;
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                    "
+                    >→</span
+                  >
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ===================== SECTION 1: WHAT'S HAPPENING ===================== -->
+        <section>
+          <section>
+            <div
+              class="slide-inner"
+              style="
+                background:
+                  radial-gradient(
+                    ellipse at 70% 60%,
+                    rgba(240, 165, 0, 0.1) 0%,
+                    transparent 60%
+                  ),
+                  var(--navy);
+              "
+            >
+              <div class="section-tag">01 — What's Happening</div>
+              <div class="accent-line"></div>
+              <h2>Your pain<br />isn't random.</h2>
+              <p
+                style="
+                  max-width: 500px;
+                  margin-top: 0.5rem;
+                  color: var(--muted);
+                "
+              >
+                Every symptom you're experiencing — the shoulder, the elbow, the
+                mid-back — traces back to a single over-worked muscle. Scroll
+                down to see the full picture.
+              </p>
+              <div
+                class="stat-row"
+                style="max-width: 500px; margin-top: 1.5rem"
+              >
+                <div class="stat-box">
+                  <div class="stat-num">3</div>
+                  <div class="stat-label">
+                    joints affected by<br />one muscle
+                  </div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-num" style="color: var(--teal)">43%</div>
+                  <div class="stat-label">
+                    greater injury risk with<br />scapular dysfunction
+                  </div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-num" style="color: var(--sage)">12wk</div>
+                  <div class="stat-label">typical full<br />recovery time</div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>01</span> <span class="current">↑ Overview</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag">01 — What's Happening</div>
+              <div class="accent-line"></div>
+              <h2>Where it hurts</h2>
+              <div class="pain-map-container">
+                <div class="body-diagram">
+                  <svg
+                    class="body-svg"
+                    viewBox="0 0 120 280"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <!-- Body silhouette -->
+                    <g opacity="0.15" fill="#94a3b8">
+                      <!-- Head -->
+                      <circle cx="60" cy="22" r="16" />
+                      <!-- Neck -->
+                      <rect x="55" y="36" width="10" height="12" rx="2" />
+                      <!-- Torso -->
+                      <path d="M30 48 L90 48 L95 130 L25 130 Z" rx="4" />
+                      <!-- Left arm -->
+                      <path d="M30 50 L10 95 L12 145 L20 145 L22 98 L38 56 Z" />
+                      <!-- Right arm -->
+                      <path
+                        d="M90 50 L110 95 L108 145 L100 145 L98 98 L82 56 Z"
+                      />
+                      <!-- Pelvis -->
+                      <path d="M28 130 L92 130 L88 160 L32 160 Z" />
+                      <!-- Left leg -->
+                      <path d="M32 158 L28 240 L40 240 L42 168 Z" />
+                      <!-- Right leg -->
+                      <path d="M88 158 L92 240 L80 240 L78 168 Z" />
+                    </g>
+                    <!-- Pain points -->
+                    <!-- Upper trap / neck -->
+                    <circle
+                      cx="50"
+                      cy="44"
+                      r="6"
+                      fill="rgba(240,165,0,0.3)"
+                      stroke="#f0a500"
+                      stroke-width="1.5"
+                    >
+                      <animate
+                        attributeName="r"
+                        values="5;8;5"
+                        dur="2s"
+                        repeatCount="indefinite"
+                      />
+                      <animate
+                        attributeName="opacity"
+                        values="0.8;0.4;0.8"
+                        dur="2s"
+                        repeatCount="indefinite"
+                      />
+                    </circle>
+                    <!-- Left shoulder -->
+                    <circle
+                      cx="26"
+                      cy="56"
+                      r="7"
+                      fill="rgba(251,113,133,0.3)"
+                      stroke="#fb7185"
+                      stroke-width="1.5"
+                    >
+                      <animate
+                        attributeName="r"
+                        values="6;9;6"
+                        dur="2.3s"
+                        repeatCount="indefinite"
+                      />
+                      <animate
+                        attributeName="opacity"
+                        values="0.8;0.4;0.8"
+                        dur="2.3s"
+                        repeatCount="indefinite"
+                      />
+                    </circle>
+                    <!-- Mid trap / rhomboid -->
+                    <circle
+                      cx="53"
+                      cy="82"
+                      r="5"
+                      fill="rgba(240,165,0,0.25)"
+                      stroke="#f0a500"
+                      stroke-width="1.2"
+                    >
+                      <animate
+                        attributeName="r"
+                        values="4;6;4"
+                        dur="1.8s"
+                        repeatCount="indefinite"
+                      />
+                    </circle>
+                    <!-- Left elbow -->
+                    <circle
+                      cx="17"
+                      cy="118"
+                      r="6"
+                      fill="rgba(251,113,133,0.3)"
+                      stroke="#fb7185"
+                      stroke-width="1.5"
+                    >
+                      <animate
+                        attributeName="r"
+                        values="5;8;5"
+                        dur="2.7s"
+                        repeatCount="indefinite"
+                      />
+                      <animate
+                        attributeName="opacity"
+                        values="0.8;0.4;0.8"
+                        dur="2.7s"
+                        repeatCount="indefinite"
+                      />
+                    </circle>
+                    <!-- Connection lines -->
+                    <line
+                      x1="50"
+                      y1="44"
+                      x2="26"
+                      y2="56"
+                      stroke="rgba(240,165,0,0.3)"
+                      stroke-width="0.8"
+                      stroke-dasharray="3,2"
+                    />
+                    <line
+                      x1="26"
+                      y1="56"
+                      x2="17"
+                      y2="118"
+                      stroke="rgba(251,113,133,0.25)"
+                      stroke-width="0.8"
+                      stroke-dasharray="3,2"
+                    />
+                    <line
+                      x1="50"
+                      y1="44"
+                      x2="53"
+                      y2="82"
+                      stroke="rgba(240,165,0,0.2)"
+                      stroke-width="0.8"
+                      stroke-dasharray="3,2"
+                    />
+                    <!-- Labels -->
+                    <text
+                      x="62"
+                      y="47"
+                      font-size="7"
+                      fill="#f0a500"
+                      font-family="monospace"
+                    >
+                      Neck/Trap
+                    </text>
+                    <text
+                      x="2"
+                      y="54"
+                      font-size="7"
+                      fill="#fb7185"
+                      font-family="monospace"
+                    >
+                      Shoulder
+                    </text>
+                    <text
+                      x="58"
+                      y="85"
+                      font-size="7"
+                      fill="#f0a500"
+                      font-family="monospace"
+                    >
+                      Mid-back
+                    </text>
+                    <text
+                      x="1"
+                      y="122"
+                      font-size="7"
+                      fill="#fb7185"
+                      font-family="monospace"
+                    >
+                      Elbow
+                    </text>
+                  </svg>
+                </div>
+                <div class="pain-points-list">
+                  <div class="pain-point amber">
+                    <div class="pain-dot amber"></div>
+                    <div class="pain-point-text">
+                      <strong>Upper trapezius &amp; neck</strong>
+                      <span
+                        >Tight, sore, the root cause. Overloaded and chronically
+                        short from training and posture.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="pain-point rose">
+                    <div class="pain-dot rose pulse"></div>
+                    <div class="pain-point-text">
+                      <strong>Left shoulder</strong>
+                      <span
+                        >Recurring pain from impingement — the shoulder blade
+                        isn't moving properly underneath.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="pain-point amber">
+                    <div class="pain-dot amber"></div>
+                    <div class="pain-point-text">
+                      <strong>Mid-trapezius &amp; rhomboids</strong>
+                      <span
+                        >Historical inter-scapular pain from trigger point
+                        referral. The muscles in between your shoulder
+                        blades.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="pain-point rose">
+                    <div class="pain-dot rose pulse"></div>
+                    <div class="pain-point-text">
+                      <strong>Left elbow</strong>
+                      <span
+                        >Downstream pain — a consequence of upper trap
+                        tightness, not a separate problem.</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>01</span> <span class="current">↓ Pain Map</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag">01 — What's Happening</div>
+              <div class="accent-line"></div>
+              <h2>The cascade</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  margin-bottom: 1.2rem;
+                  font-size: 1rem;
+                "
+              >
+                One tight muscle triggers a chain reaction. Here's how a tight
+                upper trap causes elbow pain.
+              </p>
+              <div class="cascade-flow">
+                <div class="cascade-node highlight">
+                  <div class="cascade-icon">⚡</div>
+                  <div class="cascade-text">
+                    <strong
+                      >Upper trapezius becomes overloaded &amp; tight</strong
+                    >
+                    <span
+                      >From heavy pulling, poor posture, or stress. Your
+                      neck/trap area starts to dominate.</span
+                    >
+                  </div>
+                </div>
+                <div class="cascade-arrow">↓</div>
+                <div class="cascade-node">
+                  <div class="cascade-icon">🦴</div>
+                  <div class="cascade-text">
+                    <strong>Lower trapezius gets inhibited &amp; weak</strong>
+                    <span
+                      >The upper trap "takes over" from the lower and middle
+                      trap. Your scapula loses its anchor.</span
+                    >
+                  </div>
+                </div>
+                <div class="cascade-arrow">↓</div>
+                <div class="cascade-node">
+                  <div class="cascade-icon">📐</div>
+                  <div class="cascade-text">
+                    <strong>Scapula starts shrugging during pulls</strong>
+                    <span
+                      >Instead of sliding down and in, the shoulder blade rides
+                      up. Left side much worse than right.</span
+                    >
+                  </div>
+                </div>
+                <div class="cascade-arrow">↓</div>
+                <div class="cascade-node">
+                  <div class="cascade-icon">💥</div>
+                  <div class="cascade-text">
+                    <strong>Shoulder impingement + elbow overload</strong>
+                    <span
+                      >Tendons get pinched at the shoulder. The biceps works
+                      overtime to compensate at the elbow.</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>01</span> <span class="current">↓ The Cascade</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ===================== SECTION 2: WHY IT HURTS ===================== -->
+        <section>
+          <section>
+            <div
+              class="slide-inner"
+              style="
+                background:
+                  radial-gradient(
+                    ellipse at 20% 80%,
+                    rgba(45, 212, 191, 0.1) 0%,
+                    transparent 55%
+                  ),
+                  var(--navy);
+              "
+            >
+              <div class="section-tag teal">02 — Why It Hurts</div>
+              <div class="accent-line teal"></div>
+              <h2>Three reasons<br />for your pain</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  max-width: 520px;
+                  margin-top: 0.5rem;
+                "
+              >
+                The same tight upper trap is creating pain through three
+                different biological pathways — all at once. Scroll down to
+                understand each one.
+              </p>
+              <div
+                style="
+                  display: flex;
+                  gap: 1rem;
+                  margin-top: 1.5rem;
+                  flex-wrap: wrap;
+                "
+              >
+                <div
+                  style="
+                    flex: 1;
+                    min-width: 150px;
+                    padding: 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border-top: 3px solid var(--teal);
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.4rem">🎯</div>
+                  <strong style="font-size: 1rem">Trigger Points</strong>
+                  <p
+                    style="
+                      font-size: 0.8rem;
+
+                      color: var(--muted);
+                      margin: 0.3rem 0 0;
+                    "
+                  >
+                    Knots that refer pain to distant locations
+                  </p>
+                </div>
+                <div
+                  style="
+                    flex: 1;
+                    min-width: 150px;
+                    padding: 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border-top: 3px solid var(--amber);
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.4rem">🔗</div>
+                  <strong style="font-size: 1rem">Joint Irritation</strong>
+                  <p
+                    style="
+                      font-size: 0.8rem;
+
+                      color: var(--muted);
+                      margin: 0.3rem 0 0;
+                    "
+                  >
+                    Tight muscles compressing neck joints
+                  </p>
+                </div>
+                <div
+                  style="
+                    flex: 1;
+                    min-width: 150px;
+                    padding: 1rem;
+                    background: var(--navy2);
+                    border-radius: 8px;
+                    border-top: 3px solid var(--rose);
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.4rem">⚡</div>
+                  <strong style="font-size: 1rem">Nerve Sensitisation</strong>
+                  <p
+                    style="
+                      font-size: 0.8rem;
+
+                      color: var(--muted);
+                      margin: 0.3rem 0 0;
+                    "
+                  >
+                    The "double crush" from neck to elbow
+                  </p>
+                </div>
+              </div>
+              <div class="nav-map"><span class="current">02</span></div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag teal">02 — Why It Hurts</div>
+              <div class="accent-line teal"></div>
+              <h2>🎯 Trigger points</h2>
+              <div
+                class="anatomy-box"
+                style="
+                  border-color: rgba(45, 212, 191, 0.25);
+                  background: rgba(45, 212, 191, 0.04);
+                  margin-bottom: 1.2rem;
+                "
+              >
+                <p>
+                  A trigger point is a hyper-sensitive "knot" within a muscle
+                  that, when pressed or overloaded, sends pain to a completely
+                  different location — called <em>referred pain</em>. Your neck
+                  and upper back contain the most common trigger points in the
+                  human body.
+                </p>
+              </div>
+              <div class="accordion">
+                <div class="acc-item">
+                  <button class="acc-trigger" onclick="toggleAcc(this)">
+                    Upper trap TrP1 — neck to temple
+                    <span class="acc-arrow">▾</span>
+                  </button>
+                  <div class="acc-body">
+                    <div class="acc-content">
+                      Sends pain from the upper trap along the side of the neck
+                      and up to the temple. The most common trigger point in the
+                      entire body. You likely feel this as your "tight neck."
+                    </div>
+                  </div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-trigger" onclick="toggleAcc(this)">
+                    Mid-trap TrP5 — the inter-scapular burner
+                    <span class="acc-arrow">▾</span>
+                  </button>
+                  <div class="acc-body">
+                    <div class="acc-content">
+                      Refers a burning ache directly between the shoulder blades
+                      — into your rhomboid region. This explains your historical
+                      mid-back pain, even when the rhomboids themselves are not
+                      the primary problem.
+                    </div>
+                  </div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-trigger" onclick="toggleAcc(this)">
+                    Scalene referral — neck to elbow
+                    <span class="acc-arrow">▾</span>
+                  </button>
+                  <div class="acc-body">
+                    <div class="acc-content">
+                      When the upper trap is chronically overloaded, satellite
+                      trigger points develop in the scalenes (side of the neck).
+                      Scalene trigger points refer pain extensively down the arm
+                      — into the shoulder, forearm, and lateral elbow area,
+                      mimicking tennis elbow.
+                    </div>
+                  </div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-trigger" onclick="toggleAcc(this)">
+                    Lower trap TrP3 — the "joker"
+                    <span class="acc-arrow">▾</span>
+                  </button>
+                  <div class="acc-body">
+                    <div class="acc-content">
+                      This trigger point perpetuates upper trap pain even after
+                      other points are treated. It's nicknamed "the joker"
+                      because it seems unrelated but keeps the cycle going if
+                      ignored. Treating it is essential for lasting relief.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>02</span> <span class="current">↓ Trigger Points</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag teal">02 — Why It Hurts</div>
+              <div class="accent-line teal"></div>
+              <h2>⚡ The double crush</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  margin-bottom: 1rem;
+                  max-width: 560px;
+                  font-size: 1rem;
+                "
+              >
+                This concept explains why your elbow hurts even though nothing
+                is wrong at the elbow. A nerve compressed at two points along
+                its path becomes sensitised — making both locations painful
+                under load.
+              </p>
+              <div class="two-col" style="align-items: stretch">
+                <div
+                  style="
+                    flex: 1;
+                    background: var(--navy);
+                    border-radius: 10px;
+                    padding: 1.2rem;
+                    border: 1px solid var(--border);
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--teal);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.8rem;
+                    "
+                  >
+                    CRUSH POINT 1
+                  </div>
+                  <h4
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1rem;
+                      margin: 0 0 0.5rem;
+                    "
+                  >
+                    Cervical spine
+                  </h4>
+                  <p style="font-size: 1rem; color: var(--muted)">
+                    The tight upper trap compresses C5–C6 facet joints. This
+                    irritates the nerve roots that supply the shoulder and arm,
+                    disrupting normal nerve nutrition along its full length.
+                  </p>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    padding: 0 0.5rem;
+                    font-size: 1.5rem;
+                    color: var(--rose);
+                  "
+                >
+                  ⬇
+                </div>
+                <div
+                  style="
+                    flex: 1;
+                    background: var(--navy);
+                    border-radius: 10px;
+                    padding: 1.2rem;
+                    border: 1px solid rgba(251, 113, 133, 0.3);
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--rose);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.8rem;
+                    "
+                  >
+                    CRUSH POINT 2
+                  </div>
+                  <h4
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1rem;
+                      margin: 0 0 0.5rem;
+                    "
+                  >
+                    The elbow
+                  </h4>
+                  <p style="font-size: 1rem; color: var(--muted)">
+                    Now sensitised, the same nerve becomes vulnerable to normal
+                    mechanical stress at the elbow during curls and rows —
+                    producing pain at a site that appears healthy in isolation.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="anatomy-box"
+                style="margin-top: 1rem; padding: 0.8rem 1rem"
+              >
+                <p style="font-size: 1rem">
+                  <strong style="color: var(--amber)">Key insight:</strong> 70%
+                  of patients presenting with elbow nerve pain are found to have
+                  concurrent cervical nerve root involvement. Treating the elbow
+                  alone will not resolve the pain.
+                </p>
+              </div>
+              <div class="nav-map">
+                <span>02</span> <span class="current">↓ Double Crush</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ===================== SECTION 3: RECOVERY PLAN ===================== -->
+        <section>
+          <section>
+            <div
+              class="slide-inner"
+              style="
+                background:
+                  radial-gradient(
+                    ellipse at 80% 30%,
+                    rgba(134, 239, 172, 0.08) 0%,
+                    transparent 55%
+                  ),
+                  var(--navy);
+              "
+            >
+              <div class="section-tag sage">03 — Your Recovery Plan</div>
+              <div class="accent-line sage"></div>
+              <h2>8–12 weeks.<br />Four phases.</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  max-width: 500px;
+                  margin: 0.5rem 0 1.5rem;
+                "
+              >
+                The plan works by reversing the cascade: first release what's
+                overactive, then rebuild what's been inhibited. Each phase is
+                below — scroll down for the full exercise breakdown.
+              </p>
+              <div class="phase-grid">
+                <div
+                  class="phase-card"
+                  style="border-color: rgba(251, 113, 133, 0.2)"
+                >
+                  <div class="phase-num" style="color: var(--rose)">
+                    PHASE 01
+                  </div>
+                  <h4>Pain Relief &amp; Release</h4>
+                  <p>
+                    Calm the tissue. Reduce upper trap tone. Establish basic
+                    postural awareness.
+                  </p>
+                  <div class="phase-duration" style="color: var(--rose)">
+                    Weeks 1–2 · Avoid all aggravating pulls
+                  </div>
+                </div>
+                <div
+                  class="phase-card"
+                  style="border-color: rgba(45, 212, 191, 0.2)"
+                >
+                  <div class="phase-num" style="color: var(--teal)">
+                    PHASE 02
+                  </div>
+                  <h4>Activation &amp; Motor Control</h4>
+                  <p>
+                    Wake up the inhibited muscles. Retrain movement patterns
+                    from scratch.
+                  </p>
+                  <div class="phase-duration" style="color: var(--teal)">
+                    Weeks 3–6 · Light modified training
+                  </div>
+                </div>
+                <div
+                  class="phase-card"
+                  style="border-color: rgba(240, 165, 0, 0.2)"
+                >
+                  <div class="phase-num" style="color: var(--amber)">
+                    PHASE 03
+                  </div>
+                  <h4>Strengthening &amp; Integration</h4>
+                  <p>
+                    Build real strength in the stabilisers. Begin reintroducing
+                    pulling movements.
+                  </p>
+                  <div class="phase-duration" style="color: var(--amber)">
+                    Weeks 6–10 · Progressive return
+                  </div>
+                </div>
+                <div
+                  class="phase-card"
+                  style="border-color: rgba(134, 239, 172, 0.2)"
+                >
+                  <div class="phase-num" style="color: var(--sage)">
+                    PHASE 04
+                  </div>
+                  <h4>Return to Full Training</h4>
+                  <p>
+                    Rebuild full pull-up and deadlift capacity. Establish
+                    permanent maintenance habits.
+                  </p>
+                  <div class="phase-duration" style="color: var(--sage)">
+                    Weeks 10–12+ · Full load
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map"><span class="current">03</span></div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag sage">03 — Phase 1</div>
+              <div class="accent-line rose"></div>
+              <h2 style="color: var(--rose2)">Phase 1: Release</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1rem;
+                "
+              >
+                Weeks 1–2. Do this daily. Release the overactive muscles first,
+                then activate — in that order.
+              </p>
+              <div class="scrollable">
+                <table class="ex-table">
+                  <tr>
+                    <th>Exercise</th>
+                    <th>How</th>
+                    <th>Dose</th>
+                    <th>Type</th>
+                  </tr>
+                  <tr>
+                    <td><strong>Upper trap release</strong></td>
+                    <td>
+                      Lacrosse ball against wall on upper trap. Pause on tender
+                      spots.
+                    </td>
+                    <td>60–90s each side</td>
+                    <td><span class="badge rose">Release</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Levator scapulae release</strong></td>
+                    <td>
+                      Lacrosse ball where muscle meets the top of the shoulder
+                      blade.
+                    </td>
+                    <td>60s each side</td>
+                    <td><span class="badge rose">Release</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Suboccipital release</strong></td>
+                    <td>
+                      Two tennis balls in a sock at the base of the skull,
+                      face-up. Gentle "yes/no" nodding.
+                    </td>
+                    <td>90–120s</td>
+                    <td><span class="badge rose">Release</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Thoracic foam rolling</strong></td>
+                    <td>
+                      4–5 positions from mid to upper back. 3–5 extensions at
+                      each.
+                    </td>
+                    <td>5 mins daily</td>
+                    <td><span class="badge rose">Mobility</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Upper trap stretch</strong></td>
+                    <td>
+                      Sit, anchor hand under chair. Tilt head to opposite side.
+                      Gentle overpressure.
+                    </td>
+                    <td>3×20–30s each</td>
+                    <td><span class="badge teal">Stretch</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Levator scapulae stretch</strong></td>
+                    <td>
+                      Anchor hand behind back. Turn head toward opposite armpit.
+                      Gentle pull.
+                    </td>
+                    <td>3×20–30s each</td>
+                    <td><span class="badge teal">Stretch</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Chin tucks</strong></td>
+                    <td>
+                      Retract chin straight back — "double chin" without flexing
+                      forward. Activates deep neck flexors.
+                    </td>
+                    <td>10–15 reps, 3–4×/day</td>
+                    <td><span class="badge sage">Activate</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Scapular retraction squeezes</strong></td>
+                    <td>
+                      Squeeze shoulder blades together and
+                      <em>slightly down</em> — not up. Hold 5 seconds.
+                    </td>
+                    <td>10–15 reps, 3×/day</td>
+                    <td><span class="badge sage">Activate</span></td>
+                  </tr>
+                </table>
+              </div>
+              <div class="nav-map">
+                <span>03</span> <span class="current">↓ Phase 1</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag sage">03 — Phase 2</div>
+              <div class="accent-line teal"></div>
+              <h2 style="color: var(--teal2)">Phase 2: Activate</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1rem;
+                "
+              >
+                Weeks 3–6. 4–5×/week. Always do soft tissue release
+                <em>first</em> to prevent the upper trap hijacking the movement.
+              </p>
+              <div class="scrollable">
+                <table class="ex-table">
+                  <tr>
+                    <th>Exercise</th>
+                    <th>Cue / Focus</th>
+                    <th>Dose</th>
+                    <th>Muscle</th>
+                  </tr>
+                  <tr>
+                    <td><strong>Prone Y-raise</strong> ⭐</td>
+                    <td>
+                      Face-down, arms in Y-shape, thumbs up. Pull shoulder
+                      blades DOWN and together.
+                    </td>
+                    <td>2–3×10–12 bodyweight</td>
+                    <td><span class="badge sage">Lower trap</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Side-lying external rotation</strong></td>
+                    <td>
+                      Unaffected side down. Elbow pinned to torso. Rotate
+                      forearm up only. 1–3 lb max.
+                    </td>
+                    <td>2–3×12–15</td>
+                    <td><span class="badge sage">Lower trap</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Prone horizontal abduction</strong></td>
+                    <td>
+                      Face-down, arm hanging. Raise to horizontal, thumb
+                      pointing up (external rotation).
+                    </td>
+                    <td>3×10–12</td>
+                    <td><span class="badge teal">Mid trap</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Face pulls</strong></td>
+                    <td>
+                      Band at face height. Pull to face. Cue: "back and DOWN"
+                      not back and up.
+                    </td>
+                    <td>3×15–20</td>
+                    <td><span class="badge teal">Mid trap</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Band pull-aparts</strong></td>
+                    <td>
+                      Band at shoulder height. Pull apart with depressed,
+                      retracted shoulders.
+                    </td>
+                    <td>3×15–20</td>
+                    <td><span class="badge teal">Rhomboids</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Wall push-up plus</strong></td>
+                    <td>
+                      At end of push-up, push further to protract (round
+                      forward) the shoulder blades.
+                    </td>
+                    <td>2×10–15</td>
+                    <td><span class="badge amber">Serratus</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Wall slides</strong></td>
+                    <td>
+                      Back against wall, forearms on wall. Slide arms upward
+                      while pulling shoulders away from ears.
+                    </td>
+                    <td>2×10–15</td>
+                    <td><span class="badge amber">Combined</span></td>
+                  </tr>
+                </table>
+              </div>
+              <p
+                style="
+                  font-size: 0.8rem;
+                  color: var(--amber);
+                  margin-top: 0.6rem;
+                "
+              >
+                ⭐ Prone Y-raise is the single most important exercise —
+                prioritise it.
+              </p>
+              <div class="nav-map">
+                <span>03</span> <span class="current">↓ Phase 2</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag sage">03 — Phases 3 &amp; 4</div>
+              <div class="accent-line"></div>
+              <h2>Phase 3–4: Build &amp; Return</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1rem;
+                "
+              >
+                Weeks 6 onwards. Add load to the pattern. The critical bridge is
+                the scapular pull-up.
+              </p>
+              <div class="two-col">
+                <div class="col">
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.7rem;
+                    "
+                  >
+                    PHASE 3 — WEEKS 6–10
+                  </div>
+                  <div class="routine-steps">
+                    <div class="r-step">
+                      <div class="r-num">01</div>
+                      <div class="r-text">
+                        <strong>Prone Y/T/W with dumbbells</strong
+                        ><span>Progress 1–5 lbs. 3×10–12</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">02</div>
+                      <div class="r-text">
+                        <strong>Scapular pull-ups ⭐</strong
+                        ><span
+                          >Dead hang → depress scapulae without bending elbows.
+                          Hold 3s. 4×8–10</span
+                        >
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">03</div>
+                      <div class="r-text">
+                        <strong>Neutral-grip lat pulldowns</strong
+                        ><span
+                          >50–60% of old weight. Strict depression focus.
+                          3×10–12</span
+                        >
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">04</div>
+                      <div class="r-text">
+                        <strong>Single-arm cable rows</strong
+                        ><span>Light. Left then right, match volume. 3×10</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">05</div>
+                      <div class="r-text">
+                        <strong>Face pulls + pull-aparts</strong
+                        ><span>Every session. 3×15–20 each</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--sage);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.7rem;
+                    "
+                  >
+                    PHASE 4 — WEEKS 10–12+
+                  </div>
+                  <div class="routine-steps">
+                    <div class="r-step">
+                      <div class="r-num">01</div>
+                      <div class="r-text">
+                        <strong>Assisted or band pull-ups</strong
+                        ><span
+                          >Start each rep with scapular depression at dead
+                          hang</span
+                        >
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">02</div>
+                      <div class="r-text">
+                        <strong>Eccentric pull-ups</strong
+                        ><span
+                          >5-second lowering phase. Builds strength
+                          safely.</span
+                        >
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">03</div>
+                      <div class="r-text">
+                        <strong>Full pull-ups return</strong
+                        ><span
+                          >Vary grips across sessions. Never skip scapular
+                          setup.</span
+                        >
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">04</div>
+                      <div class="r-text">
+                        <strong>Deadlifts</strong
+                        ><span
+                          >"Pack" scapulae before each set. Reduce ego
+                          load.</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      margin-top: 1rem;
+                      padding: 0.8rem;
+                      background: rgba(134, 239, 172, 0.08);
+                      border: 1px solid rgba(134, 239, 172, 0.2);
+                      border-radius: 8px;
+                    "
+                  >
+                    <p style="font-size: 1rem; color: var(--sage); margin: 0">
+                      <strong>Permanent warm-up (every session):</strong
+                      ><br />Wall slides ×10 → Band pull-aparts ×15 → Scapular
+                      pull-ups ×8 → Chin tucks ×10. Just 5 minutes.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>03</span> <span class="current">↓ Phases 3–4</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag sage">03 — Daily Routine</div>
+              <div class="accent-line sage"></div>
+              <h2>Your daily 10 minutes</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1rem;
+                "
+              >
+                This evening routine applies throughout all phases. Consistency
+                beats intensity — 10 minutes daily will outperform an hour done
+                sporadically.
+              </p>
+              <div class="two-col">
+                <div class="col">
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--teal);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.7rem;
+                    "
+                  >
+                    EVENING / POST-WORK
+                  </div>
+                  <div class="routine-steps">
+                    <div class="r-step">
+                      <div class="r-num">01</div>
+                      <div class="r-text">
+                        <strong>Upper trap stretch</strong
+                        ><span>3×20–30s each side</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">02</div>
+                      <div class="r-text">
+                        <strong>Levator scapulae stretch</strong
+                        ><span>3×20–30s each side</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">03</div>
+                      <div class="r-text">
+                        <strong>Chin tucks</strong><span>15 reps, slow</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">04</div>
+                      <div class="r-text">
+                        <strong>Thoracic foam rolling</strong
+                        ><span>5 extension positions</span>
+                      </div>
+                    </div>
+                    <div class="r-step">
+                      <div class="r-num">05</div>
+                      <div class="r-text">
+                        <strong>Suboccipital tennis ball release</strong
+                        ><span>90 seconds</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--amber);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.7rem;
+                    "
+                  >
+                    POSTURE TIPS FOR DESK WORK
+                  </div>
+                  <div class="accordion">
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Screen at eye level <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          Top third of your monitor should be at eye level,
+                          directly in front of you, at arm's length. This
+                          eliminates forward head posture — the primary driver
+                          of upper trap overload.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Armrests and shoulder relaxation
+                        <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          Ensure armrest height keeps your shoulders fully
+                          relaxed — not elevated. Elevated armrests cause 8+
+                          hours of low-level upper trap contraction daily.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Phone at eye level <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          At a 45° forward head tilt, approximately 50 pounds of
+                          force compresses the cervical spine. Raise your phone
+                          — especially during long messages.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Movement breaks every 20–30 min
+                        <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          Stand, do 5 chin tucks, and roll your shoulders.
+                          Static postures load the upper trap continuously.
+                          Frequent breaks are more effective than a single long
+                          stretch session.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>03</span> <span class="current">↓ Daily Routine</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ===================== SECTION 4: TRAINING SMARTER ===================== -->
+        <section>
+          <section>
+            <div
+              class="slide-inner"
+              style="
+                background:
+                  radial-gradient(
+                    ellipse at 50% 80%,
+                    rgba(240, 165, 0, 0.09) 0%,
+                    transparent 55%
+                  ),
+                  var(--navy);
+              "
+            >
+              <div class="section-tag">04 — Training Smarter</div>
+              <div class="accent-line"></div>
+              <h2>You don't have<br />to stop training.</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  max-width: 500px;
+                  margin: 0.5rem 0 1.5rem;
+                "
+              >
+                The right modifications let you keep building while you heal.
+                The key is switching to movements that don't reinforce the
+                dysfunction — and staying honest about load.
+              </p>
+              <div style="display: flex; gap: 1rem; max-width: 600px">
+                <div
+                  style="
+                    flex: 1;
+                    padding: 1rem;
+                    background: rgba(251, 113, 133, 0.08);
+                    border: 1px solid rgba(251, 113, 133, 0.2);
+                    border-radius: 8px;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--rose);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    AVOID
+                  </div>
+                  <ul style="margin: 0; padding-left: 1.2rem">
+                    <li
+                      style="
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Wide-grip pronated pull-ups
+                    </li>
+                    <li
+                      style="
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Barbell bent-over rows
+                    </li>
+                    <li
+                      style="
+                        font-size: 0.9rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Straight-bar barbell curls
+                    </li>
+                    <li style="font-size: 0.8rem; color: var(--muted)">
+                      Conventional deadlifts at full load
+                    </li>
+                  </ul>
+                </div>
+                <div
+                  style="
+                    flex: 1;
+                    padding: 1rem;
+                    background: rgba(134, 239, 172, 0.07);
+                    border: 1px solid rgba(134, 239, 172, 0.2);
+                    border-radius: 8px;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;DM Mono&quot;, monospace;
+                      font-size: 1rem;
+
+                      color: var(--sage);
+                      letter-spacing: 0.1em;
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    SUBSTITUTE
+                  </div>
+                  <ul style="margin: 0; padding-left: 1.2rem">
+                    <li
+                      style="
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Neutral-grip lat pulldowns
+                    </li>
+                    <li
+                      style="
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Single-arm dumbbell rows
+                    </li>
+                    <li
+                      style="
+                        font-size: 0.8rem;
+
+                        color: var(--muted);
+                        margin-bottom: 0.3rem;
+                      "
+                    >
+                      Hammer curls (neutral grip)
+                    </li>
+                    <li style="font-size: 0.8rem; color: var(--muted)">
+                      Trap bar / hex bar deadlifts
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="nav-map"><span class="current">04</span></div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag">04 — Training Smarter</div>
+              <div class="accent-line"></div>
+              <h2>Exercise swap guide</h2>
+              <div class="mod-grid">
+                <div class="mod-card">
+                  <div class="exercise-name">Pull-Ups</div>
+                  <div class="mod-swap">
+                    <span class="from">Wide pronated grip</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Neutral grip (palms facing)</span>
+                  </div>
+                  <div class="mod-swap">
+                    <span class="from">Full bodyweight</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Neutral-grip lat pulldowns</span>
+                  </div>
+                  <div class="mod-note">
+                    Neutral grip places the shoulder in its most natural
+                    position and reduces elbow stress. Lat pulldowns allow load
+                    control.
+                  </div>
+                </div>
+                <div class="mod-card">
+                  <div class="exercise-name">Rows</div>
+                  <div class="mod-swap">
+                    <span class="from">Barbell bent-over row</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Single-arm dumbbell row</span>
+                  </div>
+                  <div class="mod-swap">
+                    <span class="from">Bilateral cable row</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Neutral-grip cable row</span>
+                  </div>
+                  <div class="mod-note">
+                    Single-arm forces each side independently. Do
+                    <em>left side first</em>, then match the right to whatever
+                    the left completed — never add extra reps to the weaker
+                    side.
+                  </div>
+                </div>
+                <div class="mod-card">
+                  <div class="exercise-name">Deadlifts</div>
+                  <div class="mod-swap">
+                    <span class="from">Conventional barbell DL</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Trap bar / hex bar DL</span>
+                  </div>
+                  <div class="mod-swap">
+                    <span class="from">Full working weight</span
+                    ><span class="arrow">→</span
+                    ><span class="to">60–70% load, high handles</span>
+                  </div>
+                  <div class="mod-note">
+                    Trap bar keeps load closer to your centre and reduces
+                    shoulder/grip demands. Use high handles while symptoms
+                    persist.
+                  </div>
+                </div>
+                <div class="mod-card">
+                  <div class="exercise-name">Bicep Curls</div>
+                  <div class="mod-swap">
+                    <span class="from">Straight-bar barbell curl</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Hammer curl (neutral grip)</span>
+                  </div>
+                  <div class="mod-swap">
+                    <span class="from">Supinated DB curl</span
+                    ><span class="arrow">→</span
+                    ><span class="to">Neutral grip, slow eccentric</span>
+                  </div>
+                  <div class="mod-note">
+                    Neutral wrist position imposes the least stress on the
+                    elbow. Use a 3-second lowering phase. Dumbbells only.
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>04</span> <span class="current">↓ Swap Guide</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag">04 — Load Management</div>
+              <div class="accent-line"></div>
+              <h2>Volume &amp; intensity targets</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1.5rem;
+                "
+              >
+                The 24-hour pain response is your guide. If symptoms are notably
+                worse the day after training, you did too much.
+              </p>
+              <div class="timeline">
+                <div class="timeline-track">
+                  <div class="timeline-fill"></div>
+                </div>
+                <div class="timeline-nodes">
+                  <div class="t-node">
+                    <div class="t-dot active"></div>
+                    <div class="t-label">Weeks<br />1–2</div>
+                    <div class="t-sublabel" style="color: var(--rose)">
+                      Phase 1
+                    </div>
+                  </div>
+                  <div class="t-node">
+                    <div class="t-dot" style="border-color: var(--teal)"></div>
+                    <div class="t-label">Weeks<br />3–6</div>
+                    <div class="t-sublabel" style="color: var(--teal)">
+                      Phase 2
+                    </div>
+                  </div>
+                  <div class="t-node">
+                    <div class="t-dot" style="border-color: var(--amber)"></div>
+                    <div class="t-label">Weeks<br />6–10</div>
+                    <div class="t-sublabel" style="color: var(--amber)">
+                      Phase 3
+                    </div>
+                  </div>
+                  <div class="t-node">
+                    <div class="t-dot" style="border-color: var(--sage)"></div>
+                    <div class="t-label">Weeks<br />10–12+</div>
+                    <div class="t-sublabel" style="color: var(--sage)">
+                      Phase 4
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: repeat(4, 1fr);
+                  gap: 0.7rem;
+                  margin-top: 1.5rem;
+                "
+              >
+                <div
+                  style="
+                    padding: 0.8rem;
+                    background: var(--navy);
+                    border-radius: 8px;
+                    border: 1px solid rgba(251, 113, 133, 0.2);
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1.6rem;
+                      font-weight: 900;
+                      color: var(--rose);
+                    "
+                  >
+                    0%
+                  </div>
+                  <div
+                    style="
+                      font-size: 1rem;
+
+                      color: var(--muted);
+                      margin-top: 0.2rem;
+                    "
+                  >
+                    pulling volume<br />Phase 1
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem;
+                    background: var(--navy);
+                    border-radius: 8px;
+                    border: 1px solid rgba(45, 212, 191, 0.2);
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1.6rem;
+                      font-weight: 900;
+                      color: var(--teal);
+                    "
+                  >
+                    40%
+                  </div>
+                  <div
+                    style="
+                      font-size: 1rem;
+
+                      color: var(--muted);
+                      margin-top: 0.2rem;
+                    "
+                  >
+                    of normal volume<br />Phase 2
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem;
+                    background: var(--navy);
+                    border-radius: 8px;
+                    border: 1px solid rgba(240, 165, 0, 0.2);
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1.6rem;
+                      font-weight: 900;
+                      color: var(--amber);
+                    "
+                  >
+                    70%
+                  </div>
+                  <div
+                    style="
+                      font-size: 1rem;
+
+                      color: var(--muted);
+                      margin-top: 0.2rem;
+                    "
+                  >
+                    of normal volume<br />Phase 3
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem;
+                    background: var(--navy);
+                    border-radius: 8px;
+                    border: 1px solid rgba(134, 239, 172, 0.2);
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: &quot;Open Sans&quot;, serif;
+                      font-size: 1.6rem;
+                      font-weight: 900;
+                      color: var(--sage);
+                    "
+                  >
+                    100%
+                  </div>
+                  <div
+                    style="
+                      font-size: 1rem;
+
+                      color: var(--muted);
+                      margin-top: 0.2rem;
+                    "
+                  >
+                    full training<br />Phase 4
+                  </div>
+                </div>
+              </div>
+              <div
+                class="anatomy-box"
+                style="margin-top: 1rem; padding: 0.7rem 1rem"
+              >
+                <p style="font-size: 1rem">
+                  <strong style="color: var(--amber)"
+                    >Left/Right asymmetry rule:</strong
+                  >
+                  Start left side first on all unilateral movements. Right side
+                  matches left — same weight, same reps, never extra. This
+                  corrects imbalances without overloading the recovering side.
+                </p>
+              </div>
+              <div class="nav-map">
+                <span>04</span> <span class="current">↓ Load Management</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ===================== SECTION 5: WARNING SIGNS ===================== -->
+        <section>
+          <section>
+            <div
+              class="slide-inner"
+              style="
+                background:
+                  radial-gradient(
+                    ellipse at 30% 30%,
+                    rgba(251, 113, 133, 0.1) 0%,
+                    transparent 55%
+                  ),
+                  var(--navy);
+              "
+            >
+              <div class="section-tag rose">05 — Warning Signs</div>
+              <div class="accent-line rose"></div>
+              <h2>Know when to<br />get help.</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  max-width: 500px;
+                  margin: 0.5rem 0 1.5rem;
+                "
+              >
+                Most of what's described in this guide is self-manageable. But
+                some symptoms require professional evaluation — and a few
+                require urgent medical attention. Scroll down for the traffic
+                light system.
+              </p>
+              <div class="stat-row" style="max-width: 500px">
+                <div
+                  class="stat-box"
+                  style="border-color: rgba(134, 239, 172, 0.2)"
+                >
+                  <div
+                    class="stat-num"
+                    style="color: var(--sage); font-size: 1.5rem"
+                  >
+                    ✓ Self-manage
+                  </div>
+                  <div class="stat-label">
+                    Muscle tightness, mid-back aching, shoulder soreness during
+                    exercise
+                  </div>
+                </div>
+                <div
+                  class="stat-box"
+                  style="border-color: rgba(251, 113, 133, 0.2)"
+                >
+                  <div
+                    class="stat-num"
+                    style="color: var(--rose); font-size: 1.5rem"
+                  >
+                    ⚠ See a physio
+                  </div>
+                  <div class="stat-label">
+                    No improvement after 6 weeks, unilateral weakness,
+                    multi-joint pain
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map"><span class="current">05</span></div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy)">
+              <div class="section-tag rose">05 — Warning Signs</div>
+              <div class="accent-line rose"></div>
+              <h2>Traffic light system</h2>
+              <div class="warning-grid">
+                <div
+                  class="w-card"
+                  style="border-color: rgba(134, 239, 172, 0.2)"
+                >
+                  <div class="w-dot green"></div>
+                  <h5>Continue self-managing</h5>
+                  <ul>
+                    <li>Muscle tightness in upper trap or neck</li>
+                    <li>Aching between the shoulder blades after training</li>
+                    <li>Shoulder discomfort during heavy pulls</li>
+                    <li>General left-side fatigue</li>
+                  </ul>
+                </div>
+                <div
+                  class="w-card"
+                  style="border-color: rgba(240, 165, 0, 0.2)"
+                >
+                  <div class="w-dot amber"></div>
+                  <h5>Book a physio assessment</h5>
+                  <ul>
+                    <li>
+                      No meaningful improvement after 6 weeks of this programme
+                    </li>
+                    <li>Symptoms worsen despite activity modification</li>
+                    <li>
+                      Elbow pain that doesn't improve when pulling is removed
+                    </li>
+                    <li>Night pain that disrupts sleep consistently</li>
+                  </ul>
+                </div>
+                <div
+                  class="w-card"
+                  style="border-color: rgba(251, 113, 133, 0.2)"
+                >
+                  <div class="w-dot red"></div>
+                  <h5>Seek urgent care</h5>
+                  <ul>
+                    <li>Numbness / tingling into hand in consistent pattern</li>
+                    <li>Progressive, measurable weakness over weeks</li>
+                    <li>Visible muscle wasting (left arm looking smaller)</li>
+                    <li>Bilateral symptoms — both arms affected</li>
+                    <li>Coordination changes or gait disturbance</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>05</span> <span class="current">↓ Traffic Light</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner" style="background: var(--navy2)">
+              <div class="section-tag rose">05 — Physiotherapy</div>
+              <div class="accent-line rose"></div>
+              <h2>What a physio<br />will assess</h2>
+              <p
+                style="
+                  color: var(--muted);
+                  font-size: 1rem;
+
+                  margin-bottom: 1rem;
+                "
+              >
+                Even one appointment is valuable. You now have the vocabulary to
+                make it highly productive. Here's what they'll be looking for:
+              </p>
+              <div class="two-col">
+                <div class="col">
+                  <div class="accordion">
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Spurling's test <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          Neck extension + rotation + compression toward the
+                          affected side. 93% specific for cervical radiculopathy
+                          (nerve root compression). A positive test reproduces
+                          your arm/shoulder pain.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Upper limb tension test <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          The arm is placed in positions that progressively load
+                          the brachial plexus nerve. Reproducing arm symptoms
+                          during this test confirms neural involvement rather
+                          than purely muscular.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Cervical distraction test
+                        <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          The physio gently lifts the head to create space in
+                          the cervical joints. If arm pain reduces, it confirms
+                          that cervical compression is contributing — and that
+                          traction therapy may help.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="acc-item">
+                      <button class="acc-trigger" onclick="toggleAcc(this)">
+                        Dermatome &amp; myotome testing
+                        <span class="acc-arrow">▾</span>
+                      </button>
+                      <div class="acc-body">
+                        <div class="acc-content">
+                          Checks sensation in specific skin zones and strength
+                          in specific muscle groups to pinpoint exactly which
+                          nerve root (C5, C6, C7) is involved — if any.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div
+                    style="
+                      padding: 1.2rem;
+                      background: var(--navy);
+                      border-radius: 10px;
+                      border: 1px solid var(--border);
+                    "
+                  >
+                    <div
+                      style="
+                        font-family: &quot;DM Mono&quot;, monospace;
+                        font-size: 1rem;
+
+                        color: var(--amber);
+                        letter-spacing: 0.1em;
+                        margin-bottom: 0.7rem;
+                      "
+                    >
+                      DIAGNOSTIC ACCURACY
+                    </div>
+                    <p style="font-size: 1rem; color: var(--text)">
+                      When all four clinical tests (Spurling's, ULTT,
+                      distraction, and neurological exam) are positive, the
+                      probability of cervical radiculopathy reaches
+                      <strong style="color: var(--amber)">90%</strong>.
+                    </p>
+                    <div
+                      style="
+                        margin-top: 1rem;
+                        padding: 0.7rem;
+                        background: rgba(240, 165, 0, 0.07);
+                        border-radius: 6px;
+                      "
+                    >
+                      <p
+                        style="
+                          font-size: 1rem;
+
+                          color: var(--muted);
+                          margin: 0;
+                        "
+                      >
+                        If nerve root involvement is suspected, MRI is the gold
+                        standard imaging method. It's typically requested when
+                        symptoms persist beyond 4–6 weeks of conservative
+                        treatment or weakness is progressive.
+                      </p>
+                    </div>
+                    <div style="margin-top: 1rem">
+                      <p style="font-size: 1rem">
+                        <strong>Say this to your physio:</strong>
+                      </p>
+                      <p
+                        style="
+                          font-size: 1rem;
+
+                          color: var(--muted);
+                          font-style: italic;
+                        "
+                      >
+                        "I have recurring left shoulder and elbow pain, a tight
+                        and hypertonic upper trapezius, historical
+                        inter-scapular aching, and notable left-side weakness on
+                        pulling movements. I'd like you to screen for cervical
+                        radiculopathy and scapular dyskinesis."
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="nav-map">
+                <span>05</span> <span class="current">↓ Physio Guide</span>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="slide-inner center title-bg">
+              <div class="accent-line" style="margin: 0 auto 1.2rem"></div>
+              <h2 style="text-align: center; max-width: 600px">
+                The lower trapezius is<br />the single most impactful<br /><em
+                  style="color: var(--amber)"
+                  >intervention.</em
+                >
+              </h2>
+              <p
+                style="
+                  color: var(--muted);
+                  max-width: 460px;
+                  text-align: center;
+                  margin-top: 1rem;
+                "
+              >
+                Prone Y-raises and side-lying external rotation should become
+                staple exercises. Add a permanent 5-minute warm-up to every
+                session. Upper trap stretching daily. Non-negotiable.
+              </p>
+              <div style="display: flex; gap: 1rem; margin-top: 1.5rem">
+                <div
+                  style="
+                    padding: 0.8rem 1.2rem;
+                    background: var(--navy2);
+                    border: 1px solid var(--border);
+                    border-radius: 8px;
+                    text-align: center;
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.3rem">🔁</div>
+                  <div style="font-size: 1rem; font-weight: 500">
+                    Consistent
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted)">
+                    over sporadic
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem 1.2rem;
+                    background: var(--navy2);
+                    border: 1px solid var(--border);
+                    border-radius: 8px;
+                    text-align: center;
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.3rem">📉</div>
+                  <div style="font-size: 1rem; font-weight: 500">
+                    Release first
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted)">
+                    then activate
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem 1.2rem;
+                    background: var(--navy2);
+                    border: 1px solid var(--border);
+                    border-radius: 8px;
+                    text-align: center;
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.3rem">🔍</div>
+                  <div style="font-size: 1rem; font-weight: 500">
+                    Get screened
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted)">
+                    by a physio
+                  </div>
+                </div>
+                <div
+                  style="
+                    padding: 0.8rem 1.2rem;
+                    background: var(--navy2);
+                    border: 1px solid var(--border);
+                    border-radius: 8px;
+                    text-align: center;
+                  "
+                >
+                  <div style="font-size: 1.5rem; margin-bottom: 0.3rem">🏋️</div>
+                  <div style="font-size: 1rem; font-weight: 500">
+                    Adapt, don't stop
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted)">
+                    neutral grips + single-arm
+                  </div>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 2rem;
+                  font-family: &quot;DM Mono&quot;, monospace;
+                  font-size: 1rem;
+
+                  color: var(--muted);
+                  letter-spacing: 0.08em;
+                "
+              >
+                Press ← to revisit any section
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        transition: "fade",
+        transitionSpeed: "slow",
+        backgroundTransition: "fade",
+        controls: true,
+        progress: true,
+        center: false,
+        width: "100%",
+        height: "100%",
+        margin: 0,
+        minScale: 0.8,
+        maxScale: 1.2,
+        navigationMode: "grid",
+        keyboard: true,
+        touch: true,
+      });
+
+      function toggleAcc(trigger) {
+        const body = trigger.nextElementSibling;
+        const isOpen = trigger.classList.contains("open");
+        // Close all in same accordion
+        const allTriggers = trigger
+          .closest(".accordion")
+          .querySelectorAll(".acc-trigger");
+        allTriggers.forEach((t) => {
+          t.classList.remove("open");
+          t.nextElementSibling.classList.remove("open");
+        });
+        if (!isOpen) {
+          trigger.classList.add("open");
+          body.classList.add("open");
+        }
+      }
+    </script>
+  </body>
+</html>
